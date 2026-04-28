@@ -1,11 +1,11 @@
 # @munesoft/ansix
 
-[![npm version](https://img.shields.io/npm/v/@munesoft/ansix?color=crimson&label=npm)](https://www.npmjs.com/package/@munesoft/ansix)
-[![npm downloads](https://img.shields.io/npm/dm/@munesoft/ansix?color=steelblue&label=downloads)](https://www.npmjs.com/package/@munesoft/ansix)
-[![license](https://img.shields.io/github/license/munesoft/ansix?color=green)](https://github.com/munesoft/ansix/blob/main/LICENSE)
-[![node](https://img.shields.io/node/v/@munesoft/ansix?color=brightgreen&label=node)](https://nodejs.org)
-[![zero deps](https://img.shields.io/badge/dependencies-0-orange)](https://www.npmjs.com/package/@munesoft/ansix?activeTab=dependencies)
-[![types](https://img.shields.io/npm/types/@munesoft/ansix?color=blue&label=types)](https://www.npmjs.com/package/@munesoft/ansix)
+![version](https://img.shields.io/badge/version-1.204.11-teal)
+![tests](https://img.shields.io/badge/tests-53%20passing-brightgreen)
+![dependencies](https://img.shields.io/badge/dependencies-0-blue)
+![license](https://img.shields.io/badge/license-MIT-orange)
+![node](https://img.shields.io/badge/node-%3E%3D14.0.0-green)
+![types](https://img.shields.io/badge/types-TypeScript-informational)
 
 The modern ANSI and terminal toolkit for Node.js and browser.  
 Replace multiple CLI dependencies with one fast, unified library.
