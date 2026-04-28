@@ -1,0 +1,60 @@
+{
+  "name": "@munesoft/ansix",
+  "version": "1.204.10",
+  "description": "The modern ANSI and terminal toolkit for Node.js and browser.",
+  "keywords": [
+    "ansi",
+    "terminal",
+    "cli",
+    "strip-ansi",
+    "supports-color",
+    "string-width",
+    "cli-truncate",
+    "wrap-ansi",
+    "ansi-regex",
+    "color",
+    "cursor",
+    "hyperlink",
+    "browser"
+  ],
+  "author": "munesoft",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/types/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/types/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/munesoft/ansix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/munesoft/ansix/issues"
+  },
+  "homepage": "https://github.com/munesoft/ansix#readme"
+}
